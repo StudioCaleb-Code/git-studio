@@ -62,3 +62,17 @@ body {
         width: 100%;
     }
 }
+
+@media (min-width: 780px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        width: 100%;
+    }
+
+    .container img{
+        width: 100%;
+    }
+}
